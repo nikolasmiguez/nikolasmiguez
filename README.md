@@ -1,16 +1,17 @@
-## Hi there 👋
+## 👋 Oi, eu sou o Nikolas!
 
-<!--
-**nikolasmiguez/nikolasmiguez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudo Ciência da Computação na UFRJ e trabalho em projetos de desenvolvimento web, dados e programação.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias que uso
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![HTML, CSS, JavaScript, Python, C e MySQL](https://skillicons.dev/icons?i=html,css,js,py,c,mysql)
+
+## 🖼️ Meus projetos
+
+Veja as prévias de Brecholet, Gakalu, LegisData, Portfólio e Merlin na minha vitrine.
+
+[![Ver vitrine de projetos](https://img.shields.io/badge/Ver_vitrine_de_projetos-116746?style=for-the-badge)](https://projetos-nikolas-miguez.doubleoffer16.chatgpt.site)
+
+## 📬 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nikolas-miguez/)
