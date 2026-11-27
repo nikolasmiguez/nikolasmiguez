@@ -8,66 +8,17 @@ Estudo Ciência da Computação na UFRJ e trabalho em projetos de desenvolviment
 
 ## 🖼️ Meus projetos
 
-### Prévia dos projetos privados
+[**Abrir meu portfólio**](https://portfolio-nikolas-miguez.pages.dev/) · [**Visitar o Brecholet**](https://brecholet-rj.pages.dev/)
 
-<details>
-<summary><b>Brecholet</b> — catálogo de brechó e painel de edição</summary>
-
-O catálogo apresenta as peças disponíveis. O painel permite revisar fotos e preparar anúncios, inclusive a partir de rascunhos enviados pelo Telegram.
-
-**Exemplo ilustrativo:** foto da peça → rascunho → revisão da descrição e do preço → publicação no catálogo.
-
-[Abrir o catálogo público](https://brecholet-rj.pages.dev/)
-
-</details>
-
-<details>
-<summary><b>Portfólio</b> — site pessoal com projetos e jogo</summary>
-
-O site reúne uma apresentação, cartões dos projetos e uma página dedicada ao jogo de navegador.
-
-**Prévia da navegação:** apresentação → projetos → jogar.
-
-</details>
-
-<details>
-<summary><b>Merlin para Instagram</b> — painel de acompanhamento</summary>
-
-A extensão organiza contatos e registra o andamento das conversas em um painel local.
-
-| Contato fictício | Situação |
+| Projeto | O que dá para ver |
 | --- | --- |
-| Perfil A | Aguardando revisão |
-| Perfil B | Respondeu |
-| Perfil C | Não contatar |
+| **Portfólio** | Projetos com contexto, detalhes da implementação e demonstrações no [site do portfólio](https://portfolio-nikolas-miguez.pages.dev/#projetos). |
+| **Brecholet** | [Catálogo em funcionamento](https://brecholet-rj.pages.dev/) com fotos das peças, filtros e favoritos. |
+| **Gakalu** | [Landing page ao vivo](https://nikolasmiguez.github.io/landing-page/inicio.html) com as páginas Início, Sobre e Clube. |
+| **Bomberman** | [Versão jogável no navegador](https://portfolio-nikolas-miguez.pages.dev/jogar/) de um projeto acadêmico em C. |
+| **Recomendador de filmes** | [Notebook público no GitHub](https://github.com/nikolasmiguez/recomendacao-de-filmes) que usa avaliações do MovieLens e SVD para sugerir filmes. |
 
-</details>
-
-<details>
-<summary><b>Merlin Eventos</b> — organização de campanhas</summary>
-
-Versão da extensão voltada a eventos. O painel agrupa contatos por campanha e mostra as respostas registradas.
-
-| Campanha fictícia | Contatos | Respostas |
-| --- | ---: | ---: |
-| Feira de sábado | 12 | 3 |
-| Encontro de lojistas | 8 | 2 |
-
-</details>
-
-<details>
-<summary><b>Merlin Brechó</b> — protótipo de gestão</summary>
-
-Protótipo de uma aplicação para acompanhar peças e operações de brechó.
-
-| Peça fictícia | Situação |
-| --- | --- |
-| Jaqueta jeans | Disponível |
-| Camisa listrada | Vendida |
-
-</details>
-
-[![Ver vitrine de projetos](https://img.shields.io/badge/Ver_vitrine_de_projetos-116746?style=for-the-badge)](https://projetos-nikolas-miguez.doubleoffer16.chatgpt.site)
+No portfólio também mostro como funcionam o **MerlinBot** e o **Merlin Webhook**, com demonstrações usando dados fictícios. O **Merlin Eventos** organiza campanhas e respostas, e o **Merlin Brechó** é um protótipo para acompanhar peças e operações de brechó.
 
 ## 📬 Contato
 
